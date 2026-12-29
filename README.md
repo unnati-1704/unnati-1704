@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="profile.svg" width="100%" alt="Unnati Singh, BTech Student: skills and projects">
+  <a href="https://github.com/unnati-1704">
+    <img src="profile.svg" width="100%" alt="Unnati Singh, BTech Student: skills and projects">
+  </a>
 </p>
 
 <p align="center">
