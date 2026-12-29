@@ -22,8 +22,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=unnati-1704&label=Visits&color=1e3a5f&style=for-the-badge" alt="Number of page visits">
 </p>
-### 🌐 My Portfolio
 
-Check out my live portfolio website!
-
-[🚀 Visit My Portfolio](https://unnati-1704.github.io/unnati-1704/)
+🌐 My Portfolio
+🚀 Visit My Portfolio (https://unnati-1704.github.io/unnati-1704/)
