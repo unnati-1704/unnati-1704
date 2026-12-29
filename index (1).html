@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unnati Singh | BTech Student</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shoot"></div>
+<main>
+<nav class="glass"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+
+<header class="glass">
+  <h1>Unnati Singh</h1>
+  <div id="type">BTech Student</div>
+  <p><a class="btn neon" href="#projects">View my work</a><button type="button" class="btn neon pink" onclick="openHello()" id="helloBtn" aria-expanded="false" aria-controls="hello">Say hello</button></p>
+  <div id="hello" hidden>
+  <div class="bubble">Hello! I am Unnati 👋<br>Nice to meet you. I hope you like my profile!</div>
+  <svg viewBox="0 0 220 220" width="150" role="img" aria-label="Cartoon girl waving">
+    <path d="M55 95 Q50 25 110 25 Q170 25 165 95 L175 165 Q110 185 45 165Z" fill="#3b2418"/>
+    <path d="M55 220 Q60 148 110 148 Q160 148 165 220Z" fill="#7c4dff"/>
+    <rect x="99" y="128" width="22" height="26" rx="8" fill="#e8ac85"/>
+    <circle cx="110" cy="90" r="46" fill="#f2bd96"/>
+    <path d="M64 86 Q68 40 112 42 Q152 42 156 86 Q125 80 108 58 Q92 82 64 86Z" fill="#3b2418"/>
+    <circle cx="93" cy="96" r="5" fill="#222"/><circle cx="127" cy="96" r="5" fill="#222"/>
+    <circle cx="82" cy="110" r="7" fill="#ff8fab" opacity=".6"/><circle cx="138" cy="110" r="7" fill="#ff8fab" opacity=".6"/>
+    <path d="M97 112 Q110 126 123 112" stroke="#8a3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g class="wave"><path d="M153 172 L184 128" stroke="#7c4dff" stroke-width="18" stroke-linecap="round"/><circle cx="189" cy="117" r="13" fill="#f2bd96"/></g>
+  </svg>
+  </div>
+</header>
+
+<h2 id="about">👩‍💻 About me</h2>
+<div class="glass">🎓 I am a BTech student learning 🌐 web development, 🗄️ databases, 📡 computer networks and  Java. 🚀 I enjoy turning what I learn into small, useful projects.</div>
+
+<h2 id="skills">Skills I'm building</h2>
+<div class="grid">
+
+  <div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>🌐<br>Web</h3></div><div class="face back">• HTML<br>• CSS<br>• JavaScript</div></div></div>
+
+<div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>🗄️<br>Data</h3></div><div class="face back">• SQL</div></div></div>
+
+<div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>💻<br>Programming</h3></div><div class="face back">• Java<br>• Python<br>• C++<br>• C</div></div></div>
+
+<div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>🛡️<br>Cybersecurity</h3></div><div class="face back">• Ethical Hacking<br>• Cryptography<br>• Network Security<br>• Nmap<br>• Wireshark</div></div></div>
+
+<div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>🌐<br>Networking</h3></div><div class="face back">• TCP/IP<br>• DNS<br>• HTTP/HTTPS<br>• ARP</div></div></div>
+
+<div class="card" tabindex="0"><div class="inner"><div class="face glass"><h3>⚙️<br>Tools</h3></div><div class="face back">• Git<br>• GitHub<br>• VS Code<br>• Linux</div></div></div>
+  </div>
+
+<h2 id="projects">Projects</h2>
+<div class="project-grid">
+
+  <div class="project-card">
+    <h3>🛒 Amazon Clone</h3>
+    <p>Static e-commerce homepage built using HTML and CSS.</p>
+    <div class="language-bar">
+      <span class="html-part" style="width:65%"></span>
+      <span class="css-part" style="width:35%"></span>
+    </div>
+    <div class="language-info">
+      <span>🟠 HTML 65%</span>
+      <span>🔵 CSS 35%</span>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3>📧 Email Template</h3>
+    <p>Reusable HTML email templates for coding club communications.</p>
+    <div class="language-bar">
+      <span class="html-part" style="width:100%"></span>
+    </div>
+    <div class="language-info">
+      <span>🟠 HTML 100%</span>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3>🌌 Portfolio Website</h3>
+    <p>Personal portfolio featuring animations, glowing effects and interactive elements.</p>
+    <div class="language-bar">
+      <span class="html-part" style="width:45%"></span>
+      <span class="css-part" style="width:40%"></span>
+      <span class="js-part" style="width:15%"></span>
+    </div>
+    <div class="language-info">
+      <span>🟠 HTML 45%</span>
+      <span>🔵 CSS 40%</span>
+      <span>🟡 JavaScript 15%</span>
+    </div>
+  </div>
+
+</div>
+
+<h2>A little break</h2>
+<div class="glass" id="fun" aria-live="polite">💡 Small steps every day build big things.</div>
+
+<footer class="glass" id="contact">
+  <h3>Let's connect</h3>
+  <a class="btn" href="mailto:unnati4638@gmail.com">Email</a>
+  <a class="btn" href="https://linkedin.com/in/">LinkedIn</a>
+  <a class="btn" href="https://">GitHub</a>
+</footer>
+<div class="glass visitors">
+  <h3>Visitor count</h3>
+  <img src="https://komarev.com/ghpvc/?username=unnati-1704&label=Visits&color=1e3a5f&style=for-the-badge" alt="Number of page visits">
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
